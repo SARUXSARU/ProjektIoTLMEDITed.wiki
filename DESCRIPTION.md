@@ -4,7 +4,7 @@ The goal of the project was download data from app which simulate production of 
 
 ### Technologies used:
 - Microsoft Azure:
- Storage account
- IoT Hub
- Azure Stream Analytics
+ /n Storage account
+ /n IoT Hub
+ /n Azure Stream Analytics
 
