@@ -1,1 +1,1 @@
-Welcome to the ProjektIoTLMEDITed wiki!
+Student project for Internet Of Things using Azure Cloud.
